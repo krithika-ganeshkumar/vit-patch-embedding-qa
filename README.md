@@ -10,6 +10,29 @@ A production‑quality implementation of **Patch Embedding**, the first reliabil
 - Full engineering write‑up in `docs/patch_embedding_qa_blog.md`
 - Companion Medium article on reliability‑first Patch Embedding
 
+<p align="left">
+
+  <!-- Python version -->
+  <img src="https://img.shields.io/badge/Python-3.10+-blue.svg" />
+
+  <!-- PyTorch version -->
+  <img src="https://img.shields.io/badge/PyTorch-2.x-red.svg" />
+
+  <!-- License -->
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" />
+
+  <!-- Tests -->
+  <img src="https://img.shields.io/badge/Tests-PyTest%20✔-brightgreen.svg" />
+
+  <!-- Last commit -->
+  <img src="https://img.shields.io/github/last-commit/krithika-ganeshkumar/vit-patch-embedding-qa.svg" />
+
+  <!-- Repo size -->
+  <img src="https://img.shields.io/github/repo-size/krithika-ganeshkumar/vit-patch-embedding-qa.svg" />
+
+</p>
+
+
 # Vision Transformer (ViT) — Patch Embedding with QA Checks
 This repository implements the PatchEmbedding module for a Vision Transformer (ViT) with a strong focus on reliability, shape correctness, and QA-driven engineering.
 
