@@ -1,14 +1,16 @@
-## Reliability‑First Patch Embedding (PyTorch)
+# Reliability‑First Patch Embedding (PyTorch)
 
 A production‑quality implementation of **Patch Embedding**, the first reliability‑critical stage of a Vision Transformer (ViT). This repository focuses on **ML Systems QA**, ensuring that patch extraction is predictable, testable, and safe across input sizes and training conditions.
 
-### What this repo provides
+## What this repo provides
 
 - Clean, readable PyTorch `PatchEmbedding` implementation
 - Reliability checks: shape invariants, defensive validation, explicit assumptions
 - QA-focused test suite: shapes, failure modes, invariants
 - Full engineering write‑up in `docs/patch_embedding_qa_blog.md`
-- Companion Medium article on reliability‑first Patch Embedding
+- Companion [Medium article](https://medium.com/@krithikaganeshkumar/reliability-first-patch-embedding-designing-and-testing-the-foundation-of-a-vision-transformer-565202a88fc4)
+
+
 
 <p align="left">
 
@@ -32,8 +34,31 @@ A production‑quality implementation of **Patch Embedding**, the first reliabil
 
 </p>
 
+<p align="left">
+  <!-- badges -->
+</p>
 
-# Vision Transformer (ViT) — Patch Embedding with QA Checks
+## 🧭 Module Roadmap
+
+- Reliability-first PatchEmbedding implementation
+- QA test suite for shapes, invariants, and failure modes
+- Engineering write-up in `docs/patch_embedding_qa_blog.md`
+- External documentation write-up 
+
+
+## 🔒 Reliability Checklist (QA-Driven)
+
+- Input shape validation (H, W divisible by patch size)
+- Defensive checks for non-contiguous tensors
+- Deterministic patch extraction across devices
+- Explicit shape invariants for batch, channels, patches
+- Clear failure modes with actionable error messages
+- Unit tests for patch count, flattening, and embedding dim
+- Tests for odd-sized images and invalid patch sizes
+- No silent truncation or implicit assumptions
+
+
+## Vision Transformer (ViT) — Patch Embedding with QA Checks
 This repository implements the PatchEmbedding module for a Vision Transformer (ViT) with a strong focus on reliability, shape correctness, and QA-driven engineering.
 
 Patch embedding is the first step in the ViT pipeline. It converts an image into a sequence of patch embeddings that can be fed into a Transformer encoder.
