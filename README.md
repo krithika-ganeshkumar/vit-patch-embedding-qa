@@ -1,3 +1,14 @@
+## Reliability‑First Patch Embedding (PyTorch)
+
+A production‑quality implementation of **Patch Embedding**, the first reliability‑critical stage of a Vision Transformer (ViT). This repository focuses on **ML Systems QA**, ensuring that patch extraction is predictable, testable, and safe across input sizes and training conditions.
+
+### What this repo provides
+
+- Clean, readable PyTorch `PatchEmbedding` implementation
+- Reliability checks: shape invariants, defensive validation, explicit assumptions
+- QA-focused test suite: shapes, failure modes, invariants
+- Full engineering write‑up in `docs/patch_embedding_qa_blog.md`
+- Companion Medium article on reliability‑first Patch Embedding
 
 # Vision Transformer (ViT) — Patch Embedding with QA Checks
 This repository implements the PatchEmbedding module for a Vision Transformer (ViT) with a strong focus on reliability, shape correctness, and QA-driven engineering.
